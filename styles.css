@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+.form-container, .table-container {
+    background: white;
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    border: 1px solid #ccc;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+
+.form-group {
+    margin-bottom: 10px;
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4a90d9;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #357abd;
+}
+
+.table-container {
+    max-width: 900px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #4a90d9;
+    color: white;
+}
